@@ -1,13 +1,13 @@
-﻿## User Story 1 ([Vorname Nachname])
+## User Story 1 (Dennis Reimann)
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+Als Inhaber des Restaurants möchte ich als einzige Person in der Lage sein, die Speisekarte zu verändern, weil ich dadurch auf die Kunden reagieren und so mehr Profit einnehmen kann.
 
 ### Zielkriterien
 
-* Z1.1: [...]
-* Z1.2: [...]
-* Z1.3: [...]
-* Z1.4: [...]
+* Z1.1: Die Namen und Preise von Produkten auf der Speisekarte lassen sich beliebig ändern.
+* Z1.2: Zur Kontrolle lässt sich das Menü anzeigen.
+* Z1.3: Dieser Teil des Programms ist durch ein frei wählbares Passwort geschützt. 
+* Z1.4: An Aktionstagen werden alle Preise automatisch um 20% reduziert.
 
 ## User Story 2 ([Vorname Nachname])
 
