@@ -9,9 +9,16 @@ Als Inhaber des Restaurants möchte ich als einzige Person in der Lage sein, die
 * Z1.3: Dieser Teil des Programms ist durch ein frei wählbares Passwort geschützt. 
 * Z1.4: An Aktionstagen werden alle Preise automatisch um 20% reduziert.
 
-## User Story 2 ([Vorname Nachname])
+## User Story 2 (Hye Lin Kim)
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+Als Kunde möchte ich mit dem Bestellautomat bestellen können, damit ich nicht in der Schlange lange warten muss.
+
+### Zielkriterien
+
+* Z2.1: Der Bestellautomat zeigt den Namen und den Preis für jedes Menü.
+* Z2.2: Die Bestellung kann eingegeben werden.
+* Z2.3: Nach der Bestellung fragt der Bestellautomat, ob er das Richtige gewählt hat.
+* Z2.4: Der Gesamtbetrag wird dem Kunden angezeigt.
 
 ### Zielkriterien
 
