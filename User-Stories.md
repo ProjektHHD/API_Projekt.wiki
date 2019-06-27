@@ -20,31 +20,15 @@ Als Kunde möchte ich mit dem Bestellautomat bestellen können, damit ich nicht 
 * Z2.3: Nach der Bestellung fragt der Bestellautomat, ob er das Richtige gewählt hat.
 * Z2.4: Der Gesamtbetrag wird dem Kunden angezeigt.
 
-### Zielkriterien
+## User Story 3 (Hwimin Kang)
 
-* Z2.1: [...]
-* Z2.2: [...]
-* Z2.3: [...]
-* Z2.4: [...]
-
-## User Story 3 ([Vorname Nachname])
-
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+Als Koch möchte ich meinen aktuellen Kochprozess auf einem Blick sehen und ändern, um rechtzeitig alle Bestellungen beenden zu können.
 
 ### Zielkriterien
 
-* Z3.1: [...]
-* Z3.2: [...]
-* Z3.3: [...]
-* Z3.4: [...]
+* Z3.1: Bestellungen mit Stückzahl werden auf dem Bildschirm angezeigt.
+* Z3.2: Den Bestellungen soll ein Status hinzugefügt werden können und geändert werden können.
+* Z3.3: Alle Bestellungen sollen nach Bestellungsstatus sortiert werden.
+* Z3.4: Beendete Bestellungen können gelöscht werden und eine Nachricht kann auf dem Bildschirm angezeigt werden.
 
-## User Story 4 ([Vorname Nachname])
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
-
-### Zielkriterien
-
-* Z4.1: [...]
-* Z4.2: [...]
-* Z4.3: [...]
-* Z4.4: [...]
