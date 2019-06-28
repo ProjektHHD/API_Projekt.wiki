@@ -1,4 +1,4 @@
-﻿# Sprintplanung ([Datum])
+# Sprintplanung (28.06.2019)
 
 > Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
 > abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
@@ -6,14 +6,12 @@
 > 
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 ### Anwesende Gruppenmitglieder 
-#### [Vorname Nachname]:
-* [...]
-#### [Vorname Nachname]:
-* [...]
-#### [Vorname Nachname]:
-* [...]
-#### [Vorname Nachname]:
-* [...]
+#### Dennis Reimann:
+* **[A1.1.3]**: Der Name lässt sich durch eine Eingabe ändern. (Abhängigkeiten: A1.1.2)
+#### Hye Lin Kim:
+* **[A2.1.2]**: Das Menü mit den Preisen wird auf dem Bildschirm angezeigt. (Abhängigkeiten: A2.1.1)
+#### Hwimin Kang:
+* **[A3.1.2]**: Bestellungsliste wird mit der Stückzahl auf dem Bildschirm angezeigt. (Abhängigkeiten: A3.1.1)
 
 
 ***
