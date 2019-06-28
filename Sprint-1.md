@@ -1,4 +1,4 @@
-﻿# Sprintplanung ([Datum])
+# Sprintplanung (27.06.2019)
 
 > Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
 > abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
@@ -7,53 +7,37 @@
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 
 ### Anwesende Gruppenmitglieder 
-#### [Vorname Nachname]:
-* **[A1.1.1]**: [Formulierung der Aufgabe A1.1.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A1.1.2]**: [Formulierung der Aufgabe A1.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
-#### [Vorname Nachname]:
-* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
-#### [Vorname Nachname]:
-* **[A3.1.1]**: [Formulierung der Aufgabe A3.1.1] (Abhängigkeiten: [nicht vorhanden)
-* **[A3.1.2]**: [Formulierung der Aufgabe A3.1.2] (Abhängigkeiten: [A3.1.1])
-* **[A3.1.3]**: [Formulierung der Aufgabe A3.1.3] (Abhängigkeiten: [A3.1.2])
-* [...]
-#### [Vorname Nachname]:
-* **[A0.0.1]**: [Formulierung der Aufgabe A0.0.1] (Abhängigkeiten: [nicht vorhanden])
-* **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
-* **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
-* [...]
+#### Dennis Reimann:
+* **[A1.1.1]**: Der Nutzer wird gefragt, was er tun möchte und kann eine Eingabe machen. (Abhängigkeiten: nicht vorhanden)
+* **[A1.1.2]**: Es wird eine Klasse "Essen" mit den Attributen "Name" und "Preis" definiert (Abhängigkeiten: nicht vorhanden)
+
+#### Hye Lin Kim:
+* **[A2.1.1]**: Preis- und Essensvariablen werden definiert. (Abhängigkeiten: nicht vorhanden)
+
+#### Hwimin Kang:
+* **[A3.1.1]**: Die Klasse "Bestellung" wird definiert (Abhängigkeiten: nicht vorhanden)
 
 
 ***
 
 ***
 
-# Sprintabschluss-Meeting  ([Datum])
+# Sprintabschluss-Meeting  (28.06.2019)
 ### Anwesende Gruppenmitglieder 
- 1. [Vorname Nachname]
- 2. [Vorname Nachname]
- 3. [Vorname Nachname]
- 4. [Vorname Nachname]
+ 1. Dennis Reimann
+ 2. Hye Lin Kim
+ 3. Hwimin Kang
 
 ## Projektstatus
-### User-Story 1 - [abgeschlossen]
-* **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
+### User-Story 1 - in Bearbeitung
+* **[A1.1.1]:** abgeschlossen
+* **[A1.1.2]:** abgeschlossen
 
-### User-Story 2 - [in Bearbeitung]
-* **[A2.1.1]:** [abgeschlossen] 
-* **[A2.1.2]:** [in Bearbeitung] 
-* **[A2.1.3]:** [nicht begonnen] 
-* [...]
+### User-Story 2 - in Bearbeitung
+* **[A2.1.1]:** abgeschlossen
 
-### User-Story 3 - [in Bearbeitung]
-* **[Z.3.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[A3.2.1]**: [in Bearbeitung]
-* [...]
+### User-Story 3 - in Bearbeitung
+* **[A3.1.1]**: abgeschlossen
+
 ## Retrospektive
-[Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
+Dieser Sprint lief sehr gut ab. Wir sind alle mit unseren geplanten Aufgaben fertig geworden. Außerdem sind wir der Meinung, dass wir die Aufgaben ziemlich gerecht verteilen konnten. Es gab geringe Schwierigkeiten mit GitKraken, weswegen wir unsere Quelltexte erst kurz vor dem Sprintabschlussmeeting hochladen konnten. Das Problem bestand darin, dass wir nicht genau wussten, wie man verschiedene Branches anlegt. Außerdem kam es zu einem Problem, als zwei unserer Gruppenmitglieder gleichzeitig versuchten den Initial Commit anzulegen. Diese Probleme konnten wir allerdings lösen.
