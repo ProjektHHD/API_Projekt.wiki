@@ -18,7 +18,7 @@ Als Kunde möchte ich mit dem Bestellautomat bestellen können, damit ich nicht 
 * Z2.1: Der Bestellautomat zeigt den Namen und den Preis für jedes Menü.
 * Z2.2: Die Bestellung kann eingegeben werden.
 * Z2.3: Nach der Bestellung fragt der Bestellautomat, ob er das Richtige gewählt hat.
-* Z2.4: Der Gesamtbetrag wird dem Kunden angezeigt.
+* Z2.4: Der Gesamtbetrag wird dem Kunden angezeigt und es wird sich bei dem Kunden bedankt.
 
 ## User Story 3 (Hwimin Kang)
 
