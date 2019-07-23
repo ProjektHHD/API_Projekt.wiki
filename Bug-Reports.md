@@ -1,4 +1,4 @@
-## Bug-Report ([Dennis, Reimann])
+## Bug-Report (Dennis, Reimann)
 ## Revision:
 
 Bug: 666557fe6e059988472604a93c5643a1a30c57e4
@@ -39,14 +39,19 @@ Der Gesamtpreis wird richtig berechnet.
 Gesamtpreis ist die Summe des Preis1 und Preis2 und Preis von der letzte Bestellung .
 z.B) Bestellte Produkt essen1 (1Stück), essen2 (1Stück)  
 Gesamtpreis=Preis des essen1 + Preis des essen2 + Preis von der letzte Bestellung 
+
 	    =1.00+1.00+1.00
+
 	    =3.00 
 
 ## Reproduktion des Fehlers:
 
 -Öffnen des Programms,
+
 -Bestellungsprodukte eingeben,
+
 -Stückzahl eingeben,
+
 -Bestellung durch Eingabe einer 6 beenden.
 
 ## Mögliche Lösungen:
@@ -54,9 +59,45 @@ Gesamtpreis=Preis des essen1 + Preis des essen2 + Preis von der letzte Bestellun
 Die Klammer in Zeile 31 wird in Zeile 47 verschoben.
 
 Gesmatpreis=Preis des essen1 + Preis des essen2
+
 	    =1.00+1.00
+		
 	    =2.00
 
-## Bug-Report ([Vorname, Nachname])
-[...]
+## Bug-Report (Hwimin, Kang)
+## Revision:
+
+Bug: 8a37c296c0207b3aef95deeff3f5ce6082a4068c
+
+Bugfix: 28448f110bce94bb904846cd6bae12aee2243891
+
+## Erwartetes Verhalten:
+
+Bei Eingabe einer "2" soll nicht mehr nachgefragt werden, ob man den Zustand ändern möchte.
+
+## Beschreibung des Fehlers:
+
+Der Nutzer wird immer weiter gefragt, ob er den Zustand ändern möchte, obwohl er eine "2" eingegeben hat.
+
+Ursprünglich war geplant, dass der Nutzer einen char-Wert "Y" oder "N" eingibt.
+
+Daher kam das Problem, da bei der Überprüfung von der if-Schleife Anführungszeichen verwendet wurde.
+
+
+## Reproduktion des Fehlers:
+
+Öffnen des Programms,
+
+Auswahl der Eingabezeile,
+
+Eingabe einer "2" bei der Frage "Zustand aendern?",
+
+Der Nutzer wird unendlich weiter gefragt.
+
+
+## Mögliche Lösungen:
+
+Entfernung der Anführungszeichen,
+
+Änderung des Datentyp von z_aendern.
 
