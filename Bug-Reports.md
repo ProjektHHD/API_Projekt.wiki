@@ -23,8 +23,39 @@ Eingabe eines Strings, der der Anfang des Wortes "passwort" ist (z.B "p", "pa", 
 
 Der Vergleich der Eingabe und des korrekten Passwortes wird erst beendet, wenn beide Strings zuende sind.
 
-## Bug-Report ([Vorname, Nachname])
-[...]
+## Bug-Report (Hye Lin, Kim)
+## Revision:
+
+Bug: 0b8f28079c899b4054dc14935331858284183d71
+
+Bugfix: 379ad91ef4b08523655abd774c671910cb57b967
+
+## Erwartetes Verhalten:
+
+Der Gesamtpreis wird richtig berechnet.
+
+## Beschreibung des Fehlers:
+
+Gesamtpreis ist die Summe des Preis1 und Preis2 und Preis von der letzte Bestellung .
+z.B) Bestellte Produkt essen1 (1Stück), essen2 (1Stück)  
+Gesamtpreis=Preis des essen1 + Preis des essen2 + Preis von der letzte Bestellung 
+	    =1.00+1.00+1.00
+	    =3.00 
+
+## Reproduktion des Fehlers:
+
+-Öffnen des Programms,
+-Bestellungsprodukte eingeben,
+-Stückzahl eingeben,
+-Bestellung durch Eingabe einer 6 beenden.
+
+## Mögliche Lösungen:
+
+Die Klammer in Zeile 31 wird in Zeile 47 verschoben.
+
+Gesmatpreis=Preis des essen1 + Preis des essen2
+	    =1.00+1.00
+	    =2.00
 
 ## Bug-Report ([Vorname, Nachname])
 [...]
