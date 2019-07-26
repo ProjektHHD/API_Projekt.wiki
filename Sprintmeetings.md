@@ -1,15 +1,39 @@
-﻿# 1. Sprintmeeting ([Datum])
+# Formulierung der Aufgaben
+### Dennis Reimann
+* A1.1.1 Der Nutzer wird gefragt, was er tun möchte
+* A1.1.2 Es wird eine Klasse "Essen" mit den Attributen "Name" und "Preis" definiert
+* A1.1.3 Der Name lässt sich durch eine Eingabe ändern
+* A1.1.4 Der Preis lässt sich durch eine Eingabe ändern
+* A1.2.1 Das Menü lässt sich zur Kontrolle ausgeben
+* A1.3.1 Bevor sich das Programm starten lässt wird das Passwort abgefragt
+* A1.3.2 Das Passwort lässt sich ändern
+* A1.3.3 Bevor das Passwort geändert werden kann, muss das alte Passwort erneut eingegeben werden
+* A1.4.1 Man kann den Aktionstagsmodus beliebig ein- und ausschalten
+* A1.4.2 Ist der Modus aktiviert, werden automatisch alle Preise um 20% reduziert
+
+### Hyelin Kim
+
+
+### Hwimin Kang
+
+# 1. Sprintmeeting (27.06.2019)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
-##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+### Dennis Reimann:
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
-##### Aufgetretene Probleme (optional)
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* A.1.1.1
+* A.1.1.2
+
+
+### Hyelin Kim:
+##### Geplant
+* A2.1.1
+
+
+### Hwimin Kang:
+##### Geplant
+* A3.1.1
+
 
 ### [Vorname Nachname]:
 ##### Bearbeitet
@@ -19,42 +43,209 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Vorname Nachname]:
-##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
-
-### [Vorname Nachname]:
-##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
-
-# 2. Sprintmeeting ([Datum])
+# 2. Sprintmeeting (28.06.2019)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### Dennis Reimann:
 ##### Bearbeitet
-* [...]
+* A1.1.1
+* A1.1.2
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
-
-## [...]
+* A1.1.3
 
 
-# 10. Sprintmeeting ([Datum])
+### Hyelin Kim:
+##### Bearbeitet
+* A2.1.1
+##### Geplant
+* A2.1.2
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A3.1.1
+##### Geplant
+* A3.1.2
+
+
+# 3. Sprintmeeting (01.07.2019)
+## Anwesende Gruppenmitglieder
+
+### Dennis Reimann:
+##### Bearbeitet
+* A1.1.3
+##### Geplant
+* A1.1.4
+
+
+### Hyelin Kim:
+##### Bearbeitet
+* A2.1.2
+##### Geplant
+* A2.2.1
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A3.1.2
+##### Geplant
+* A3.2.1
+* A3.2.2
+
+
+# 4. Sprintmeeting (03.07.2019)
+## Anwesende Gruppenmitglieder
+
+### Dennis Reimann:
+##### Bearbeitet
+* A1.1.4
+##### Geplant
+* A1.2.1
+
+
+### Hyelin Kim:
+##### Bearbeitet
+* A2.2.1
+##### Geplant
+* A2.2.2
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A3.2.1
+* A3.2.2
+##### Geplant
+* A3.2.3
+* A3.2.4
+
+
+# 5. Sprintmeeting (05.07.2019)
+## Anwesende Gruppenmitglieder
+
+### Dennis Reimann:
+##### Bearbeitet
+* A1.2.1
+##### Geplant
+* A1.3.1
+
+
+### Hyelin Kim:
+##### Bearbeitet
+* A2.2.2
+##### Geplant
+* A2.3.1
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A3.2.3
+* A3.2.4
+##### Geplant
+* A3.2.5
+
+
+# 6. Sprintmeeting (09.07.2019)
+## Anwesende Gruppenmitglieder
+
+### Dennis Reimann:
+##### Bearbeitet
+* A1.3.1
+##### Geplant
+* A1.3.2
+
+
+### Hyelin Kim:
+##### Bearbeitet
+* A2.3.1
+##### Geplant
+* A2.4.1
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A3.2.5
+##### Geplant
+* A3.3.1
+
+
+# 7. Sprintmeeting (11.07.2019)
+## Anwesende Gruppenmitglieder
+
+### Dennis Reimann:
+##### Bearbeitet
+* A1.3.2
+##### Geplant
+* A1.3.3
+
+
+### Hyelin Kim:
+##### Bearbeitet
+* A2.4.1
+##### Geplant
+* A2.4.2
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A3.3.1
+##### Geplant
+* A3.4.1
+
+
+# 8. Sprintmeeting (13.07.2019)
+## Anwesende Gruppenmitglieder
+
+### Dennis Reimann:
+##### Bearbeitet
+* A1.3.3
+##### Geplant
+* A1.4.1
+
+
+### Hyelin Kim:
+##### Bearbeitet
+* A2.4.2
+##### Geplant
+* A2.2.3
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A3.4.1
+##### Geplant
+* A3.1.1_1
+* A3.1.1_2
+
+
+# 9. Sprintmeeting (20.07.2019)
+## Anwesende Gruppenmitglieder
+
+### Dennis Reimann
+##### Bearbeitet
+* A1.4.1
+##### Geplant
+* A1.4.2
+
+
+### Hyelin Kim
+##### Bearbeitet
+* A2.2.3
+##### Geplant
+* A
+
+# 10. Sprintmeeting (26.07.2019)
 ## Anwesende Gruppenmitglieder 
-### [Vorname Nachname]:
+
+### Dennis Reimann:
 ##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* A1.4.2
+
+
+### Hyelin Kim:
+##### Bearbeitet
+* A
+
+
+### Hwimin Kang:
+##### Bearbeitet
+* A
