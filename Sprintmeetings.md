@@ -11,8 +11,15 @@
 * A1.4.1 Man kann den Aktionstagsmodus beliebig ein- und ausschalten
 * A1.4.2 Ist der Modus aktiviert, werden automatisch alle Preise um 20% reduziert
 
-### Hyelin Kim
-
+### Hye Lin Kim
+* A2.1.1 Variabeln des Preises und Essens definieren.
+* A2.1.2 Das Menü mit dem Preise wird auf dem Birdschirm angezeigt.
+* A2.2.1 Der Kunde wird gefragt, was er bestellen will. 
+* A2.2.2 Bestellte Produktliste werden angezeigt.
+* A2.3.1 Bestellungskontrolle wird betrieben, “Ja” oder “Nein”.
+* A2.4.1 Der Gesamtpreis wird berechnet, aber noch nicht auf dem Bildschirm angezeigt.
+* A2.4.2 Gesamtpreis wird auf der Bildschirm angezeigt.
+* A2.4.3 Es wird sich bei dem Kunde bedankt.
 
 ### Hwimin Kang
 
@@ -25,7 +32,7 @@
 * A.1.1.2
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Geplant
 * A2.1.1
 
@@ -35,13 +42,6 @@
 * A3.1.1
 
 
-### [Vorname Nachname]:
-##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
 
 # 2. Sprintmeeting (28.06.2019)
 ## Anwesende Gruppenmitglieder 
@@ -54,7 +54,7 @@
 * A1.1.3
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
 * A2.1.1
 ##### Geplant
@@ -68,7 +68,7 @@
 * A3.1.2
 
 
-# 3. Sprintmeeting (01.07.2019)
+# 3. Sprintmeeting (02.07.2019)
 ## Anwesende Gruppenmitglieder
 
 ### Dennis Reimann:
@@ -78,7 +78,7 @@
 * A1.1.4
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
 * A2.1.2
 ##### Geplant
@@ -103,7 +103,7 @@
 * A1.2.1
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
 * A2.2.1
 ##### Geplant
@@ -119,7 +119,7 @@
 * A3.2.4
 
 
-# 5. Sprintmeeting (05.07.2019)
+# 5. Sprintmeeting (06.07.2019)
 ## Anwesende Gruppenmitglieder
 
 ### Dennis Reimann:
@@ -129,7 +129,7 @@
 * A1.3.1
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
 * A2.2.2
 ##### Geplant
@@ -144,7 +144,7 @@
 * A3.2.5
 
 
-# 6. Sprintmeeting (09.07.2019)
+# 6. Sprintmeeting (10.07.2019)
 ## Anwesende Gruppenmitglieder
 
 ### Dennis Reimann:
@@ -154,7 +154,7 @@
 * A1.3.2
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
 * A2.3.1
 ##### Geplant
@@ -168,7 +168,7 @@
 * A3.3.1
 
 
-# 7. Sprintmeeting (11.07.2019)
+# 7. Sprintmeeting (12.07.2019)
 ## Anwesende Gruppenmitglieder
 
 ### Dennis Reimann:
@@ -178,7 +178,7 @@
 * A1.3.3
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
 * A2.4.1
 ##### Geplant
@@ -192,7 +192,7 @@
 * A3.4.1
 
 
-# 8. Sprintmeeting (13.07.2019)
+# 8. Sprintmeeting (14.07.2019)
 ## Anwesende Gruppenmitglieder
 
 ### Dennis Reimann:
@@ -202,11 +202,11 @@
 * A1.4.1
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
-* A2.4.2
+* A2.4.2 (in Bearbeitung)
 ##### Geplant
-* A2.2.3
+* A2.4.2
 
 
 ### Hwimin Kang:
@@ -227,11 +227,11 @@
 * A1.4.2
 
 
-### Hyelin Kim
+### Hye Lin Kim
 ##### Bearbeitet
-* A2.2.3
+* A2.4.2
 ##### Geplant
-* A
+* A2.4.3
 
 # 10. Sprintmeeting (26.07.2019)
 ## Anwesende Gruppenmitglieder 
@@ -241,9 +241,9 @@
 * A1.4.2
 
 
-### Hyelin Kim:
+### Hye Lin Kim:
 ##### Bearbeitet
-* A
+* A2.4.3
 
 
 ### Hwimin Kang:
