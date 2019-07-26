@@ -26,15 +26,17 @@
 * [c75972e59c9a2d3e97b57c2e22e6b7e5ce8abb03 - Commit 9]
 * [0fb15e20df295246b2a15967b79ce3fe281bb4e1r - Commit 10]
 
-### [Vorname Nachname]:
+### [Hwimin Kang]:
 
-* [Revisionsnummer - Commit 1]
-* [Revisionsnummer - Commit 2]
-* [Revisionsnummer - Commit 3]
-* [Revisionsnummer - Commit 4]
-* [Revisionsnummer - Commit 5]
-* [Revisionsnummer - Commit 6]
-* [Revisionsnummer - Commit 7]
-* [Revisionsnummer - Commit 8]
-* [Revisionsnummer - Commit 9]
-* [Revisionsnummer - Commit 10]
+* [1f57ccc6a83970da2e557deb6c2fcada93de78da - Commit 1]
+* [3b99dca4ab1bfd4feb1fe4600916e34caae3b2ab - Commit 2]
+* [4a41f9c6a0b75bfccc92a3ccb8031c782910ed79 - Commit 3]
+* [c635723531096344de560a1e17fed71d65bd1b5b - Commit 4]
+* [df3c667be245dcc72881d6a682a9de680be72a8d - Commit 5]
+* [493e4e407329baed08b31c9709422bda301a896c - Commit 6]
+* [8a37c296c0207b3aef95deeff3f5ce6082a4068c - Commit 7]
+* [c03e651d15ee1b9ea79ed014f542bd6d1761068a - Commit 8]
+* [0babf6ea67fa5d39b9afd024ba7666c9295a7561 - Commit 9]
+* [fe480cec408495cc022a4256a723a17b2a624a99 - Commit 10]
+* [98a39b87957cb0b4c53fafe63c22185971f17f05 - Commit 11]
+* [48c5a566c56ff361257289190a77ed9bd18e35d9 - Commit 12]
