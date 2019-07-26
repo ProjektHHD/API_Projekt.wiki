@@ -22,6 +22,16 @@
 * A2.4.3 Es wird sich bei dem Kunde bedankt.
 
 ### Hwimin Kang
+* A3.1.1 Bestellung Klasse ist definiert.
+* A3.1.2 Bestellungsliste wird mit der Stückzahl auf dem Bildschirm angezeigt.
+* A3.2.1 Bestellungszustandsvariable wird hinzugefügt.
+* A3.2.2 Auf der Bestellungsliste wird der Bestellungszustand angezeigt.
+* A3.2.3 Die Klassenmethode für Bestellungszustandsänderung ist definiert.
+* A3.2.4 Der Zustand lässt sich ändern.
+* A3.2.5 Koch wird wieder gefragt, ob er noch einen anderen Bestellungszustand ändern will.
+* A3.3.1 Alle Bestellungen werden nach dem Bestellungsstatus sortiert.
+* A3.4.1 Beendete Bestellung wird auf der Bestellungsliste gelöscht.
+* A3.4.2 Meldung ist auf dem Bildschirm angezeigt, wenn die Bestellung fertig und abholbar ist.
 
 # 1. Sprintmeeting (27.06.2019)
 ## Anwesende Gruppenmitglieder 
@@ -116,7 +126,6 @@
 * A3.2.2
 ##### Geplant
 * A3.2.3
-* A3.2.4
 
 
 # 5. Sprintmeeting (06.07.2019)
@@ -139,8 +148,8 @@
 ### Hwimin Kang:
 ##### Bearbeitet
 * A3.2.3
-* A3.2.4
 ##### Geplant
+* A3.2.4
 * A3.2.5
 
 
@@ -163,9 +172,10 @@
 
 ### Hwimin Kang:
 ##### Bearbeitet
+* A3.2.4
 * A3.2.5
 ##### Geplant
-* A3.3.1
+* A3.3.1 (Mit Funktion)
 
 
 # 7. Sprintmeeting (12.07.2019)
@@ -187,7 +197,7 @@
 
 ### Hwimin Kang:
 ##### Bearbeitet
-* A3.3.1
+* A3.3.1 (Mit Funktion)
 ##### Geplant
 * A3.4.1
 
@@ -213,8 +223,8 @@
 ##### Bearbeitet
 * A3.4.1
 ##### Geplant
-* A3.1.1_1
-* A3.1.1_2
+* A3.1.1_1 (Korrektur)
+* A3.1.1_2 (Korrektur)
 
 
 # 9. Sprintmeeting (20.07.2019)
@@ -233,6 +243,13 @@
 ##### Geplant
 * A2.4.3
 
+### Hwimin Kang
+##### Bearbeitet
+* A3.1.1_1 (Korrektur)
+* A3.1.1_2 (Korrektur)
+##### Geplant
+* A3.4.2
+
 # 10. Sprintmeeting (26.07.2019)
 ## Anwesende Gruppenmitglieder 
 
@@ -248,4 +265,4 @@
 
 ### Hwimin Kang:
 ##### Bearbeitet
-* A
+* A3.4.2
