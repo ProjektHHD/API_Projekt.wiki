@@ -25,7 +25,7 @@
  3. Hwimin Kang
 
 ## Projektstatus
-### User-Story 1 - in Bearbeitung
+### User-Story 1 - in Bearbeitung (c28dc727cc393ebc3f80c0fd95adba087088a183)
 * **[A1.1.3]:** abgeschlossen
 
 ### User-Story 2 - in Bearbeitung
