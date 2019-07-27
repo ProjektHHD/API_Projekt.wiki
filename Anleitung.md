@@ -8,12 +8,15 @@ Das Programm richtet sich an drei Personengruppen:
 Das Programm kann folgendermaßen benutzt werden:  
 Wenn das Programm gestartet wird, befindet sich der Nutzer zunächst in dem Teil des Programms, dass sich an den Chef richtet. Daher wird als erstes das Passwort abgefragt. Das Passwort lautet "passwort". Dass das korrekte Passwort auf dem Bildschirm angezeigt wird, ist selbstverständlich nur dafür da, dass Sie auf das Programm zugreifen können. In einem tatsächlichem Programm, würde diese Zeile natürlich gelöscht werden.  
 ![2waswollensietun](https://user-images.githubusercontent.com/49682414/61992964-815c3500-b065-11e9-9dd4-6e51e80df488.jpg)
-Danach erreichen Sie das Hauptmenü des Chefs. Sie können durch das Menü navigieren, indem Sie die entsprechende Zahl in der Eingabezeile eingeben. Bevor das Programm sinnvoll verwendet werden kann, sollte eine Speisekarte erstellt werden. Geben Sie hierfür eine "2" ein und geben Sie danach Namen und Preise für die fünf Speisen auf der Speisekarte ein. Bei den Namen dürfen keine Leerzeichen verwendet werden.  
+Danach erreichen Sie das Hauptmenü des Chefs. Sie können durch das Menü navigieren, indem Sie die entsprechende Zahl in der Eingabezeile eingeben. Bevor das Programm sinnvoll verwendet werden kann, sollte eine Speisekarte erstellt werden. Geben Sie hierfür eine "2" ein und geben Sie danach Namen und Preise für die fünf Speisen auf der Speisekarte ein. Bei den Namen dürfen keine Leerzeichen verwendet werden.   
+![6preisbearbeiten](https://user-images.githubusercontent.com/49682414/61993022-237c1d00-b066-11e9-8553-9c08b3fe2e43.jpg)  
 Mit "1" lässt sich das Menü zur Kontrolle auf dem Bildschirm anzeigen. Mit "3" kann das Passwort geändert werden. Mit "4" kann die Rabattaktion aktiviert werden. Ist die Rabattaktion aktiviert, werden alle Preise automatisch um 20% reduziert.  
+![aktion](https://user-images.githubusercontent.com/49682414/61993080-b3ba6200-b066-11e9-86f9-883262bd8ed1.jpg)
 Sind Sie mit allen Einstellungen zufrieden, können Sie mit "5" das Menü des Chefs verlassen.  
 
 Dann erreichen Sie das Menü des Kunden. Hier können Sie entscheiden, was Sie bestellen möchten. Hierfür geben Sie die Zahl ein, die zu der Speise gehört, für die Sie sich entschieden haben. Wenn Sie fertig sind, können Sie Ihre Bestellung mit "6" beenden.  
 Anschließend wird die Bestellung und der Gesamtpreis angezeigt. Danach wird der Kunde gefragt, ob die Bestellung so richtig ist. Wenn die Bestellung richtig ist, wird sich bei dem Kunden bedankt. Wenn die Bestellung nicht richtig ist, kann sie erneut eingegeben werden.  
+![13neubestellung](https://user-images.githubusercontent.com/49682414/61993109-29263280-b067-11e9-8208-44acdac2e22c.jpg)
 Dieser Prozess wird fünf mal durchgeführt, um fünf verschiedene Kunden zu simulieren.  
 Die Bestellungsliste wird an den Koch weitergereicht.  
 
@@ -24,6 +27,7 @@ Es gibt drei verschiedene angezeigte Zustände: 1="Bestellt", 2="in Bearbeitung"
 Hier kann der Koch den Zustand ändern, wenn er gerade angefangen hat, zu kochen oder schon fertig ist.  
 Wenn man den Zustand ändern will, muss man bei der Frage "1" eingeben. Dann wird man gefragt, welche Bestellung in welchen Zustand gesetzt werden soll.  
 Der Koch wird immer weiter gefragt, bis er keinen Zustand mehr ändern will, d.h. bis bei der Frage „Zustand ändern?“ eine "2" eingegeben wird.  
+![zustand](https://user-images.githubusercontent.com/49682414/61993156-ced9a180-b067-11e9-935d-f26e05094dd4.jpg)
 Danach werden die Bestellungen automatisch nach dem Zustand sortiert, damit der Koch auf einem Blick gut sehen, was er noch kochen soll.  
 Reihenfolge: In Bearbeitung(vorne)-> Bestellt -> Abholbar(unten)  
 Beendete Bestellungen werden von der Liste gelöscht. Stattdessen wird unter der Liste eine Meldung angezeigt, dass die Bestellung abholbar ist, damit sich der Koch besser auf die ausstehenden Bestellungen konzentrieren kann und der Kunde merkt, dass seine Bestellung komplett fertig ist.
