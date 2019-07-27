@@ -78,7 +78,7 @@
 * A3.1.2
 
 
-# 3. Sprintmeeting (02.07.2019)
+# 3. Sprintmeeting (01.07.2019)
 ## Anwesende Gruppenmitglieder
 
 ### Dennis Reimann:
@@ -128,7 +128,7 @@
 * A3.2.3
 
 
-# 5. Sprintmeeting (06.07.2019)
+# 5. Sprintmeeting (05.07.2019)
 ## Anwesende Gruppenmitglieder
 
 ### Dennis Reimann:
