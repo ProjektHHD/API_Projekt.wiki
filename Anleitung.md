@@ -19,7 +19,7 @@ Die Bestellungsliste wird an den Koch weitergereicht.
 Nachdem Kunden am Automat bestellt haben, kann der Koch auf diese Daten zugreifen.  
 Zunächst werden die fünf Bestellungen auf der Bestellungsliste angezeigt, damit der Koch auf einem Blick erkennen kann, was er kochen soll.  
 Danach wird der Koch gefragt, ob er den Zustand ändern will.  
-Es gibt drei verschiedene angezeigte Zustände: "Bestellt", "in Bearbeitung" und "abholbar".
+Es gibt drei verschiedene angezeigte Zustände: 1="Bestellt", 2="in Bearbeitung" und 0="abholbar".
 Hier kann der Koch den Zustand ändern, wenn er gerade angefangen hat, zu kochen oder schon fertig ist.  
 Wenn man den Zustand ändern will, muss man bei der Frage "1" eingeben. Dann wird man gefragt, welche Bestellung in welchen Zustand gesetzt werden soll.  
 Der Koch wird immer weiter gefragt, bis er keinen Zustand mehr ändern will, d.h. bis bei der Frage „Zustand ändern?“ eine "2" eingegeben wird.  
