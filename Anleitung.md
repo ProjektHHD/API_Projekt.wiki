@@ -7,7 +7,7 @@ Das Programm richtet sich an drei Personengruppen:
 
 Das Programm kann folgendermaßen benutzt werden:  
 Wenn das Programm gestartet wird, befindet sich der Nutzer zunächst in dem Teil des Programms, dass sich an den Chef richtet. Daher wird als erstes das Passwort abgefragt. Das Passwort lautet "passwort". Dass das korrekte Passwort auf dem Bildschirm angezeigt wird, ist selbstverständlich nur dafür da, dass Sie auf das Programm zugreifen können. In einem tatsächlichem Programm, würde diese Zeile natürlich gelöscht werden.  
-(https://user-images.githubusercontent.com/49682414/61992964-815c3500-b065-11e9-9dd4-6e51e80df488.jpg))
+![2waswollensietun](https://user-images.githubusercontent.com/49682414/61992964-815c3500-b065-11e9-9dd4-6e51e80df488.jpg)
 Danach erreichen Sie das Hauptmenü des Chefs. Sie können durch das Menü navigieren, indem Sie die entsprechende Zahl in der Eingabezeile eingeben. Bevor das Programm sinnvoll verwendet werden kann, sollte eine Speisekarte erstellt werden. Geben Sie hierfür eine "2" ein und geben Sie danach Namen und Preise für die fünf Speisen auf der Speisekarte ein. Bei den Namen dürfen keine Leerzeichen verwendet werden.  
 Mit "1" lässt sich das Menü zur Kontrolle auf dem Bildschirm anzeigen. Mit "3" kann das Passwort geändert werden. Mit "4" kann die Rabattaktion aktiviert werden. Ist die Rabattaktion aktiviert, werden alle Preise automatisch um 20% reduziert.  
 Sind Sie mit allen Einstellungen zufrieden, können Sie mit "5" das Menü des Chefs verlassen.  
