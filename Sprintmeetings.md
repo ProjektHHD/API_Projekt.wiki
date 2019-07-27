@@ -126,6 +126,7 @@
 * A3.2.2
 ##### Geplant
 * A3.2.3
+* A3.2.4
 
 
 # 5. Sprintmeeting (05.07.2019)
@@ -148,8 +149,8 @@
 ### Hwimin Kang:
 ##### Bearbeitet
 * A3.2.3
-##### Geplant
 * A3.2.4
+##### Geplant
 * A3.2.5
 
 
@@ -172,7 +173,6 @@
 
 ### Hwimin Kang:
 ##### Bearbeitet
-* A3.2.4
 * A3.2.5
 ##### Geplant
 * A3.3.1 (Mit Funktion)
