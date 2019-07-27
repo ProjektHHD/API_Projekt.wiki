@@ -23,6 +23,8 @@
 
 ### Hwimin Kang
 * A3.1.1 Bestellung Klasse ist definiert.
+* A3.1.1_1 Bestellungsnummer wurde hinzugefügt, damit Kunde sofort erkennen kann, wenn seine Bestellung fertig ist. (Korrektur: neue Attribute)
+* A3.1.1_2 Klassenattribute und Klassenmethoden wurden geändert. (Korrektur: Mit Array)
 * A3.1.2 Bestellungsliste wird mit der Stückzahl auf dem Bildschirm angezeigt.
 * A3.2.1 Bestellungszustandsvariable wird hinzugefügt.
 * A3.2.2 Auf der Bestellungsliste wird der Bestellungszustand angezeigt.
