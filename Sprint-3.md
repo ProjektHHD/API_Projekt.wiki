@@ -35,7 +35,7 @@
 * **[Z1.2]:** abgeschlossen (230942a32c3b078b65bc6b8b508d88999fc815db)
 ### User-Story 2 - in Bearbeitung
 * **[Z2.2]:** abgeschlossen (c31a3be61b8e76a7bcebf7b7abb96f0b6111cfe3)
-### User-Story 3 - in Bearbeitung
+### User-Story 3 - in Bearbeitung (493e4e407329baed08b31c9709422bda301a896c)
 * **[A3.2.3]:** abgeschlossen
 * **[A3.2.4]:** abgeschlossen
 
