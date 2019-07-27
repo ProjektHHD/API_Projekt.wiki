@@ -26,8 +26,3 @@ Der Koch wird immer weiter gefragt, bis er keinen Zustand mehr ändern will, d.h
 Danach werden die Bestellungen automatisch nach dem Zustand sortiert, damit der Koch auf einem Blick gut sehen, was er noch kochen soll.  
 Reihenfolge: In Bearbeitung(vorne)-> Bestellt -> Abholbar(unten)  
 Beendete Bestellungen werden von der Liste gelöscht. Stattdessen wird unter der Liste eine Meldung angezeigt, dass die Bestellung abholbar ist, damit sich der Koch besser auf die ausstehenden Bestellungen konzentrieren kann und der Kunde merkt, dass seine Bestellung komplett fertig ist.
- ᐧ
-
-
-
- 
