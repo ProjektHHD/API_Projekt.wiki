@@ -28,7 +28,7 @@ Der Vergleich der Eingabe und des korrekten Passwortes wird erst beendet, wenn b
 
 Bug: 0b8f28079c899b4054dc14935331858284183d71
 
-Bugfix: 379ad91ef4b08523655abd774c671910cb57b967
+Bugfix: a943c7d64b08ee715628600a124f3f2c05110e5b
 
 ## Erwartetes Verhalten:
 
