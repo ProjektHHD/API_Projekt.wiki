@@ -12,7 +12,7 @@
 * A1.4.2 Ist der Modus aktiviert, werden automatisch alle Preise um 20% reduziert
 
 ### Hye Lin Kim
-* A2.1.1 Variabeln des Preises und Essens definieren.
+* A2.1.1 Variablen des Preises und Essens definieren.
 * A2.1.2 Das Menü mit dem Preise wird auf dem Birdschirm angezeigt.
 * A2.2.1 Der Kunde wird gefragt, was er bestellen will. 
 * A2.2.2 Bestellte Produktliste werden angezeigt.
